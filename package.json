@@ -1,0 +1,26 @@
+{
+  "name": "context-window-monitor",
+  "version": "1.1.0",
+  "description": "Antigravity plugin (MCP App) to inspect context window fill, token breakdown, prompt cache hit rates, and top context consumers.",
+  "main": "dist/server.cjs",
+  "scripts": {
+    "build": "node build.mjs",
+    "start": "node dist/server.cjs"
+  },
+  "keywords": [
+    "antigravity",
+    "mcp-app",
+    "context-window",
+    "prompt-cache",
+    "token-monitor"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/ext-apps": "^2.0.4",
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2"
+  }
+}

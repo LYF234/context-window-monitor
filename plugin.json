@@ -1,0 +1,21 @@
+{
+  "name": "context-window-monitor",
+  "displayName": "Context Window Monitor",
+  "version": "1.1.0",
+  "description": "Monitor Antigravity context window fill, input/output tokens, prompt cache hit rates, and top context consumers across local conversations.",
+  "logo": "assets/logo.svg",
+  "author": {
+    "name": "OneG",
+    "url": "https://github.com/LYF234"
+  },
+  "homepage": "https://github.com/LYF234/context-window-monitor",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/LYF234/context-window-monitor.git"
+  },
+  "suggestedPrompts": [
+    "Open the Context Window Monitor panel",
+    "Inspect token usage and prompt cache hit rate for this session",
+    "Find the largest tool outputs consuming context in this conversation"
+  ]
+}
